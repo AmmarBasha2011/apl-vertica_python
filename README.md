@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة vertica_python للغة APL
 
 مكتبة vertica_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vertica_python`.
